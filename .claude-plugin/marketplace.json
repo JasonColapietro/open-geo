@@ -1,0 +1,18 @@
+{
+  "name": "open-geo",
+  "owner": {
+    "name": "Jason Colapietro",
+    "url": "https://github.com/JasonColapietro"
+  },
+  "metadata": {
+    "description": "Open GEO by Suede: 23 open-source agent skills for SEO, GEO (generative engine optimization), AEO and AI search visibility in Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "open-geo",
+      "source": "./",
+      "strict": true,
+      "description": "Installs all 23 Open GEO skills: core SEO and GEO skills (technical audits, AI citation optimization, visibility grading, programmatic SEO, content strategy, directory submissions, analytics) and SEO-adjacent skills for competitors, copy, PR, newsroom, social, video, image, ASO and launch packaging."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "open-geo",
+  "version": "0.1.0",
+  "description": "Open GEO by Suede: 23 open-source agent skills for SEO, GEO, AEO and AI search visibility in Claude Code.",
+  "author": {
+    "name": "Jason Colapietro",
+    "url": "https://github.com/JasonColapietro"
+  },
+  "homepage": "https://github.com/JasonColapietro/open-geo",
+  "repository": "https://github.com/JasonColapietro/open-geo",
+  "license": "MIT",
+  "keywords": [
+    "seo",
+    "geo",
+    "aeo",
+    "ai-search",
+    "generative-engine-optimization",
+    "answer-engine-optimization",
+    "llm-seo",
+    "technical-seo",
+    "content-strategy",
+    "claude-code",
+    "agent-skills"
+  ],
+  "skills": "./skills/"
+}

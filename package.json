@@ -1,0 +1,20 @@
+{
+  "name": "open-geo",
+  "version": "0.1.0",
+  "description": "Open-source generative engine optimization (GEO) and SEO skills for Claude Code and other agents.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JasonColapietro/open-geo.git"
+  },
+  "homepage": "https://github.com/JasonColapietro/open-geo",
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "test": "node scripts/validate.mjs && node --test skills/suede-seo-audit/scripts/tests/*.test.mjs"
+  }
+}
