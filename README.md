@@ -2,6 +2,8 @@
 
 Suede's open SEO and GEO skill pack: 23 agent skills that get your site found in search and cited by AI answer engines.
 
+**These are the same skills Suede and [Jason Colapietro](https://github.com/JasonColapietro) use for multimillion-dollar clients.**
+
 Open GEO gives Claude Code, Codex and any other agent host the full playbook for modern search. Audit and fix technical SEO, earn citations in ChatGPT, Perplexity, Gemini and Google AI Overviews, scale programmatic pages, plan content, and ship the copy, PR, social and launch assets that build authority. Each skill is a self-contained directory your agent loads on demand, with the method, references and exact fixes built in.
 
 ## Install
