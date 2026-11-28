@@ -6,7 +6,6 @@ Open GEO is a free, open-source (MIT) pack of 23 agent skills for generative eng
 
 **These are the same skills Suede and [Jason Colapietro](https://github.com/JasonColapietro) use for multimillion-dollar clients.**
 
-
 ## Install Open GEO in Claude Code, Codex or any agent host
 
 **Claude Code plugin**
