@@ -102,6 +102,10 @@ Run `suede-ai-seo` to fix crawler access, align your entity facts, and turn key 
 
 Every skill is pinned to an exact upstream commit in [SOURCE.lock](SOURCE.lock). Refresh the set with `scripts/sync-from-pack.sh <pack-checkout> <ref>`, then run `npm test` to validate it.
 
+## Read the book
+
+[*The Screenshot: Why AI Recommends Your Competitors, and How to Fix It*](https://seo.suedeai.ai/book) is Jason Colapietro's eleven-chapter field manual on GEO and SEO: capture what answer engines say about your market, repair the sources behind those answers, and measure the result. Free to read on the web, as a PDF or as an EPUB.
+
 ## Who built Open GEO
 
 Open GEO is built and maintained by Suede and Jason Colapietro, from [Suede's SEO, GEO and PR practice](https://seo.suedeai.ai).
