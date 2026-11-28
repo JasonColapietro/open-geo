@@ -1,6 +1,6 @@
 {
   "name": "open-geo",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Open GEO by Suede: 23 open-source agent skills for generative engine optimization (GEO), AI SEO, AEO and technical SEO, for Claude Code, Codex and any agent host.",
   "license": "MIT",
   "private": true,

@@ -4,6 +4,15 @@ All notable changes to Open GEO are documented in this file. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project uses
 [Semantic Versioning](https://semver.org/).
 
+## 0.1.1 — 2026-11-27
+
+### Changed
+
+- LICENSE names Suede as the copyright holder (MIT terms unchanged).
+- README, plugin and marketplace descriptions lead with GEO, AI SEO and AEO
+  search terms, add an FAQ, note client use, and link the book
+  *The Screenshot*.
+
 ## 0.1.0 — 2026-11-27
 
 ### Added
