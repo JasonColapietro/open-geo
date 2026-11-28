@@ -5,14 +5,14 @@
     "url": "https://github.com/JasonColapietro"
   },
   "metadata": {
-    "description": "Open GEO by Suede: 23 open-source agent skills for SEO, GEO (generative engine optimization), AEO and AI search visibility in Claude Code."
+    "description": "Open GEO by Suede: 23 open-source Claude Code skills for generative engine optimization (GEO), AI SEO, AEO and technical SEO."
   },
   "plugins": [
     {
       "name": "open-geo",
       "source": "./",
       "strict": true,
-      "description": "Installs all 23 Open GEO skills: core SEO and GEO skills (technical audits, AI citation optimization, visibility grading, programmatic SEO, content strategy, directory submissions, analytics) and SEO-adjacent skills for competitors, copy, PR, newsroom, social, video, image, ASO and launch packaging."
+      "description": "Installs all 23 Open GEO skills by Suede. Core SEO, GEO and AEO skills cover technical SEO audits, AI citation optimization for ChatGPT, Perplexity, Gemini and Google AI Overviews, visibility grading, programmatic SEO, content strategy, directory submissions and analytics. SEO-adjacent skills cover competitor pages, copy, PR, newsroom, social, video, image SEO, ASO and launch packaging."
     }
   ]
 }

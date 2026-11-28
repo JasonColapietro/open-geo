@@ -1,12 +1,13 @@
-# Open GEO
+# Open GEO: Generative Engine Optimization and AI SEO Skills for Claude Code and Codex
 
-Suede's open SEO and GEO skill pack: 23 agent skills that get your site found in search and cited by AI answer engines.
+**23 open-source agent skills that get your site ranked in Google and cited by ChatGPT, Perplexity, Gemini and Google AI Overviews.**
+
+Open GEO is a free, open-source (MIT) pack of 23 agent skills for generative engine optimization (GEO), AI SEO, answer engine optimization (AEO) and technical SEO, built by Suede and [Jason Colapietro](https://github.com/JasonColapietro). It gives Claude Code, Codex and any other agent host the full playbook for modern search: scored technical SEO audits with exact fixes, AI citation optimization (crawler policy, entity consistency, llms.txt, citation-ready pages), programmatic SEO, content strategy, and the competitor pages, copy, PR, social, video, image SEO, ASO and launch assets that build authority. Install it as a Claude Code plugin with `/plugin marketplace add JasonColapietro/open-geo`, or with `npx skills add JasonColapietro/open-geo`.
 
 **These are the same skills Suede and [Jason Colapietro](https://github.com/JasonColapietro) use for multimillion-dollar clients.**
 
-Open GEO gives Claude Code, Codex and any other agent host the full playbook for modern search. Audit and fix technical SEO, earn citations in ChatGPT, Perplexity, Gemini and Google AI Overviews, scale programmatic pages, plan content, and ship the copy, PR, social and launch assets that build authority. Each skill is a self-contained directory your agent loads on demand, with the method, references and exact fixes built in.
 
-## Install
+## Install Open GEO in Claude Code, Codex or any agent host
 
 **Claude Code plugin**
 
@@ -35,9 +36,9 @@ cp -R skills/suede-seo-audit ~/.claude/skills/
 cp -R skills/suede-seo-audit .agents/skills/
 ```
 
-## Skills
+## The 23 skills
 
-### Core SEO and GEO
+### Core SEO, GEO and AEO skills (7)
 
 | Skill | What it does |
 |---|---|
@@ -49,7 +50,7 @@ cp -R skills/suede-seo-audit .agents/skills/
 | [`suede-directory-submissions`](skills/suede-directory-submissions/SKILL.md) | Selects and sequences startup, SaaS, AI and MCP directory listings, tracking submissions and verified backlinks. |
 | [`suede-analytics`](skills/suede-analytics/SKILL.md) | Sets up GA4, GTM, key events, consent, UTMs and search and AI channels with readback proof. |
 
-### SEO-adjacent
+### SEO-adjacent skills (16): competitor pages, copy, PR, social, video, image SEO, ASO and launch
 
 | Skill | What it does |
 |---|---|
@@ -72,13 +73,39 @@ cp -R skills/suede-seo-audit .agents/skills/
 
 `NOT FOR` routes that name skills outside this set resolve in the full [Suede creator skills pack](https://github.com/JasonColapietro/suede-creator-skills).
 
-## Staying current
+## FAQ
+
+### What is Open GEO?
+
+Open GEO is an open-source pack of 23 agent skills from Suede for generative engine optimization (GEO), AI SEO, answer engine optimization (AEO), technical SEO and SEO-adjacent marketing. It runs in Claude Code, Codex and any other agent host. It is MIT licensed, and these are the same skills Suede and Jason Colapietro use for multimillion-dollar clients.
+
+### What is generative engine optimization (GEO)?
+
+Generative engine optimization makes your content easy for AI answer engines (ChatGPT, Perplexity, Gemini and Google AI Overviews) to retrieve, trust and cite. In Open GEO, `suede-ai-seo` covers AI crawler policy (including GPTBot), entity consistency, llms.txt, citation-ready pages, off-site evidence and prompt-panel measurement. `suede-seo-audit` grades generative search as one of its audit lanes.
+
+### What is the difference between GEO, AEO and SEO?
+
+SEO earns rankings in classic search results. AEO (answer engine optimization) structures pages so engines can lift a direct answer from them. GEO earns citations inside AI-generated answers. Open GEO covers all three in one pack: scored SEO audits, answer-first copy, and AI citation work.
+
+### How do I install Open GEO in Claude Code?
+
+Run `/plugin marketplace add JasonColapietro/open-geo`, then `/plugin install open-geo@open-geo`. Skills run as `/open-geo:<skill>`, for example `/open-geo:suede-seo-audit`. You can also use the skills CLI: `npx skills add JasonColapietro/open-geo`.
+
+### Does Open GEO work with Codex and other AI agents?
+
+Yes. Each skill is a self-contained directory with a `SKILL.md`. Copy `skills/<name>` into `.agents/skills/` for Codex, into `~/.claude/skills/` for Claude Code, or into your host's skills folder.
+
+### How do I get my website cited by ChatGPT and Perplexity?
+
+Run `suede-ai-seo` to fix crawler access, align your entity facts, and turn key pages into citation-ready answers. Then run `suede-visibility-grader` to grade each page on AI citation readiness, with up to five ranked fixes.
+
+## Versioning and updates
 
 Every skill is pinned to an exact upstream commit in [SOURCE.lock](SOURCE.lock). Refresh the set with `scripts/sync-from-pack.sh <pack-checkout> <ref>`, then run `npm test` to validate it.
 
-## Built by Suede
+## Who built Open GEO
 
-Open GEO comes from [Suede's SEO, GEO and PR practice](https://seo.suedeai.ai).
+Open GEO is built and maintained by Suede and Jason Colapietro, from [Suede's SEO, GEO and PR practice](https://seo.suedeai.ai).
 
 ## License
 
