@@ -4,7 +4,7 @@
 
 Open GEO is a free, open-source (MIT) pack of 23 agent skills for generative engine optimization (GEO), AI SEO, answer engine optimization (AEO) and technical SEO, built by Suede and [Jason Colapietro](https://github.com/JasonColapietro). It gives Claude Code, Codex and any other agent host the full playbook for modern search: scored technical SEO audits with exact fixes, AI citation optimization (crawler policy, entity consistency, llms.txt, citation-ready pages), programmatic SEO, content strategy, and the competitor pages, copy, PR, social, video, image SEO, ASO and launch assets that build authority. Install it as a Claude Code plugin with `/plugin marketplace add JasonColapietro/open-geo`, or with `npx skills add JasonColapietro/open-geo`.
 
-**These are the same skills Suede and [Jason Colapietro](https://github.com/JasonColapietro) use for multimillion-dollar clients.**
+**These are the same skills Suede and [Jason Colapietro](https://github.com/JasonColapietro) use for 6-figure contracts.**
 
 ## Install Open GEO in Claude Code, Codex or any agent host
 
@@ -76,7 +76,7 @@ cp -R skills/suede-seo-audit .agents/skills/
 
 ### What is Open GEO?
 
-Open GEO is an open-source pack of 23 agent skills from Suede for generative engine optimization (GEO), AI SEO, answer engine optimization (AEO), technical SEO and SEO-adjacent marketing. It runs in Claude Code, Codex and any other agent host. It is MIT licensed, and these are the same skills Suede and Jason Colapietro use for multimillion-dollar clients.
+Open GEO is an open-source pack of 23 agent skills from Suede for generative engine optimization (GEO), AI SEO, answer engine optimization (AEO), technical SEO and SEO-adjacent marketing. It runs in Claude Code, Codex and any other agent host. It is MIT licensed, and these are the same skills Suede and Jason Colapietro use for 6-figure contracts.
 
 ### What is generative engine optimization (GEO)?
 
