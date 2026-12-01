@@ -1,0 +1,4 @@
+# The vendored skill cards link to this file. Their upstream scanner record:
+# https://github.com/JasonColapietro/suede-creator-skills/blob/b94c9717e4ef6b7f52ddfeb4b8e1efcacb2b6c55/.plugin-scanner.toml
+[scanner]
+ignore_paths = []
