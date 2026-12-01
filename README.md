@@ -50,7 +50,6 @@ Run this in the project you want to audit. The Skills CLI adds all 23 folders un
 npx --yes skills@1.9.1 add JasonColapietro/open-geo --agent codex --skill '*' -y
 ```
 
-
 ## Start here by job
 
 - **Audit a site change.** Give [`suede-seo-audit`](skills/suede-seo-audit/SKILL.md) two HTML inventories. Review the changed fields, identify the person responsible for the release and decide whether each change was intentional.
@@ -126,7 +125,7 @@ The skill cards describe the upstream Suede Skills release. Open GEO has its own
 
 ## Read the book
 
-[*The Screenshot: Why AI Recommends Your Competitors, and How to Fix It*](https://suedeai.ai/seo/book) is Jason Colapietro's eleven-chapter field manual on GEO and SEO: capture what answer engines say about your market, repair the sources behind those answers, and measure the result. Free to read on the web, as a PDF or as an EPUB.
+[*The Screenshot: Why AI Recommends Your Competitors, and How to Fix It*](https://suedeai.ai/seo/book) is Jason Colapietro's eleven-chapter field manual on GEO and SEO: capture what answer engines say about your market, repair the sources behind those answers, and measure the result. Reading the chapters and downloading the PDF or EPUB requires a verified email.
 
 ## Who built Open GEO
 
