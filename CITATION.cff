@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Cite Open GEO using the release you used. SOURCE.lock records the upstream Suede Skills revision."
+title: "Open GEO"
+type: software
+authors:
+  - name: "Suede"
+repository-code: "https://github.com/JasonColapietro/open-geo"
+license: MIT
