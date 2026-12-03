@@ -1,5 +1,5 @@
 source: https://github.com/JasonColapietro/suede-creator-skills
-commit: 29a2cccb70f8661dc03625a1e55432758aad3678
+commit: ac1db14fcf3f6dacb664e9cfdeef1bdb2a7456b7
 version: 0.19.4
 skills:
   - suede-seo-audit
