@@ -4,6 +4,8 @@ Catch a page that picked up a `noindex` directive before you sign off a release.
 
 **[Install Open GEO and run the audit](https://skills.suedeai.ai/open-geo/#quickstart)** · [Suede Skills Directory listing](https://suedeai.directory/plugins/#open-geo) · [Release 0.1.1](https://github.com/JasonColapietro/open-geo/releases/tag/v0.1.1)
 
+Suede maintains all 23 Open GEO skills in its main skills repository. [Star Suede Skills](https://github.com/JasonColapietro/suede-creator-skills).
+
 <picture>
   <source media="(max-width: 640px)" srcset="examples/noindex-demo-portrait.png">
   <img src="examples/noindex-demo.png" alt="Open GEO compared two HTML revisions of Suede’s retired /dav/ page. The noindex field changed from false to true.">
