@@ -69,6 +69,17 @@ while IFS= read -r line || [ -n "$line" ]; do
 done < "$LOCK"
 [ "${#SKILLS[@]}" -gt 0 ] || die "no skills listed in SOURCE.lock"
 
+LOCAL="$REPO/LOCAL_SKILLS"
+[ -f "$LOCAL" ] || die "missing LOCAL_SKILLS"
+for n in "${SKILLS[@]}"; do
+  if grep -Fxq -- "$n" "$LOCAL"; then
+    die "refusing to replace locally maintained skill: $n"
+  fi
+done
+while IFS= read -r n || [ -n "$n" ]; do
+  [[ "$n" =~ ^suede-[a-z0-9-]+$ ]] && [ -f "$REPO/skills/$n/SKILL.md" ] || die "invalid or missing local skill: $n"
+done < "$LOCAL"
+
 TMP="$(mktemp -d "${TMPDIR:-/tmp}/sync-from-pack.XXXXXX")"
 trap 'rm -rf "$TMP"' EXIT
 
@@ -109,8 +120,8 @@ if [ "$MODE" = check ]; then
     for d in "$REPO"/skills/*/; do
       [ -d "$d" ] || continue
       n="$(basename "$d")"
-      if ! in_lock "$n"; then
-        echo "EXTRA            skills/$n (not in SOURCE.lock)"
+      if ! in_lock "$n" && ! grep -Fxq -- "$n" "$LOCAL"; then
+        echo "EXTRA            skills/$n (not in SOURCE.lock or LOCAL_SKILLS)"
         bad=1
       fi
     done

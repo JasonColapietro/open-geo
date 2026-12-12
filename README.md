@@ -1,17 +1,43 @@
-# Open GEO: SEO, GEO and AEO skills for reviewing a site
+# Open GEO · SEO and AI visibility audits by Suede
 
-Catch a page that picked up a `noindex` directive before you sign off a release. Suede’s Open GEO gives SEO leads 23 skills for inspecting site changes, improving pages and reviewing evidence from AI answers.
+**Which page should you fix first?** Mark the pages that sell, book or collect inquiries. Open GEO ranks the problems it can prove, shows affected URLs and checks proposed edits against a copy of your pages. Bring dated AI answers to see where buyers get a competitor’s link instead.
 
-**[Install Open GEO and run the audit](https://skills.suedeai.ai/open-geo/#quickstart)** · [Suede Skills Directory listing](https://suedeai.directory/plugins/#open-geo) · [Release 0.1.1](https://github.com/JasonColapietro/open-geo/releases/tag/v0.1.1)
+[Run the revenue audit](skills/suede-revenue-audit/SKILL.md) · [View the sample report (PDF)](examples/revenue-audit.pdf) · [Star Suede Skills](https://github.com/JasonColapietro/suede-creator-skills)
 
-Suede maintains all 23 Open GEO skills in its main skills repository. [Star Suede Skills](https://github.com/JasonColapietro/suede-creator-skills).
+## Run a free audit
+
+Use Python 3.10+ from a fresh checkout of the current branch. The demo runs offline with no account, email, API key or package install.
+
+```bash
+git clone --depth 1 https://github.com/JasonColapietro/open-geo.git
+cd open-geo
+python3 -B skills/suede-revenue-audit/scripts/run.py --input skills/suede-revenue-audit/examples/demo.json --out demo-report
+```
+
+Open `demo-report/report.html`. The fictional guitar school has a sales page marked `noindex` and a broken link to pricing. Compare the two proposed changes with the original. The indexing decision stays with the site owner.
+
+For a public site you manage, replace the domain and the sales paths below. This samples up to 20 pages by default. Use a fresh output directory for each run. Keep reports private because they include page source and any supplied data.
+
+```bash
+python3 -B skills/suede-revenue-audit/scripts/run.py --site https://example.com/ --sales /services --sales /book --out site-report
+```
+
+**Paste this into your agent after installing the current skills**
+
+> Use suede-revenue-audit on [URL]. Find the pages where people buy or book. Verify the biggest obstacle, show the affected URLs and preview the safest edits. Compare my AI citations with named competitors if I supplied answers. Give me the first ten fixes worth making, how to check each one and a printable report. Leave production untouched.
+
+**Want help with the findings?** [Run client audits in Suede Agent Studio](https://suedeai.app/seo-audit?utm_source=open_geo&utm_medium=github&utm_campaign=revenue_audit&utm_content=studio) or [request a free assessment from Suede Agency](https://suedeai.agency/assessment?utm_source=open_geo&utm_medium=github&utm_campaign=revenue_audit&utm_content=agency) for managed SEO and GEO work. Your audit stays local.
+
+## Reproduce a release check
+
+[Original quickstart](https://skills.suedeai.ai/open-geo/#quickstart) · [Suede Skills Directory listing](https://suedeai.directory/plugins/#open-geo) · [Previous release 0.1.1](https://github.com/JasonColapietro/open-geo/releases/tag/v0.1.1)
 
 <picture>
   <source media="(max-width: 640px)" srcset="examples/noindex-demo-portrait.png">
   <img src="examples/noindex-demo.png" alt="Open GEO compared two HTML revisions of Suede’s retired /dav/ page. The noindex field changed from false to true.">
 </picture>
 
-## Quickstart
+### HTML comparison
 
 Two public revisions of Suede’s `/dav/` page show what a release check can catch. Suede deliberately retired the variant. Open GEO compared the same URL before and after and found two changes in the source HTML.
 
@@ -35,6 +61,8 @@ The audit reads saved HTML. Search Console and a dated sample of engine answers 
 
 ## Install in an agent
 
+The revenue audit ships on the default branch. If your installation is pinned to v0.1.1, use a fresh checkout above or update your plugin. In Claude Code use `/open-geo:suede-revenue-audit`. In Codex use `$suede-revenue-audit`.
+
 Viewing the page source and running this demo require no model account. Using an agent interactively requires your own configured session.
 
 ### Claude Code
@@ -49,7 +77,7 @@ claude plugin list
 
 ### Codex
 
-Run this in the project you want to audit. The Skills CLI adds all 23 folders under `.agents/skills/`. Start Codex in that directory and ask `$suede-seo-audit` to review the supplied HTML.
+Run this in the project you want to audit. The Skills CLI adds all 24 folders under `.agents/skills/`. Start Codex in that directory and ask `$suede-seo-audit` to review the supplied HTML.
 
 ```bash
 npx --yes skills@1.9.1 add JasonColapietro/open-geo --agent codex --skill '*' -y
@@ -61,12 +89,13 @@ npx --yes skills@1.9.1 add JasonColapietro/open-geo --agent codex --skill '*' -y
 - **Improve a page around a real query.** Give [`suede-copy`](skills/suede-copy/SKILL.md) the URL, the exact query from a dated search export and the reader’s task. Ask for a revised title, H1 and opening answer, then inspect the changes against the source.
 - **Check visibility in search and AI answers.** Give [`suede-ai-seo`](skills/suede-ai-seo/SKILL.md) a dated prompt panel with the answers and cited URLs. Compare it with search performance for the same page and period. Keep missing observations marked unmeasured.
 
-## The 23 skills
+## The 24 skills
 
-### Core SEO, GEO and AEO skills (7)
+### Core SEO, GEO and AEO skills (8)
 
 | Skill | What it does |
 |---|---|
+| [`suede-revenue-audit`](skills/suede-revenue-audit/SKILL.md) | Ranks sales-page issues, compares cited competitors and produces a printable report and staged edits. |
 | [`suede-seo-audit`](skills/suede-seo-audit/SKILL.md) | Scored A-F audit across technical access, metadata, schema, links, E-E-A-T and generative search, with exact fixes. |
 | [`suede-ai-seo`](skills/suede-ai-seo/SKILL.md) | Reviews evidence for AI citations on a fixed prompt panel, including crawler policy, entity consistency, citation-ready pages and prompt-panel measurement. |
 | [`suede-visibility-grader`](skills/suede-visibility-grader/SKILL.md) | Grades one page A-F on findability, clarity, CTA, proof, AI citation readiness and design, with up to five ranked fixes. |
@@ -102,7 +131,7 @@ npx --yes skills@1.9.1 add JasonColapietro/open-geo --agent codex --skill '*' -y
 
 ### What is Open GEO?
 
-Suede maintains 23 skills for technical SEO, answer engine optimization (AEO), generative engine optimization (GEO) and related publishing work. The repository includes the instructions, supporting files and source-review tools under the [MIT license](LICENSE).
+Suede maintains 24 skills for technical SEO, answer engine optimization (AEO), generative engine optimization (GEO) and related publishing work. The repository includes the instructions, supporting files and source-review tools under the [MIT license](LICENSE).
 
 ### What is generative engine optimization (GEO)?
 
@@ -126,7 +155,7 @@ Run `suede-ai-seo` to fix crawler access, align your entity facts, and turn key 
 
 ## Versioning and updates
 
-The skill cards describe the upstream Suede Skills release. Open GEO has its own [version](VERSION) and [release history](CHANGELOG.md). Every skill is pinned to an exact upstream commit in [SOURCE.lock](SOURCE.lock). Refresh the set with `scripts/sync-from-pack.sh <pack-checkout> <ref>`, then run `npm test` to validate it.
+The revenue audit is maintained in this repository and listed in [LOCAL_SKILLS](LOCAL_SKILLS). Open GEO has its own [version](VERSION) and [release history](CHANGELOG.md). Each remaining skill is pinned to an exact upstream commit in [SOURCE.lock](SOURCE.lock). Refresh the set with `scripts/sync-from-pack.sh <pack-checkout> <ref>`, then run `npm test` with Node 22+ and Python 3.10+ to validate it.
 
 ## Read the book
 

@@ -2,3 +2,4 @@ node_modules/
 .DS_Store
 .suede-graph-flo-xr/
 reports/
+__pycache__/
