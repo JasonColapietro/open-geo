@@ -146,7 +146,14 @@ function compareSets(label, list) {
   if (missing.length) fail("skill set", `${label} is missing: ${missing.join(", ")}`);
   if (extra.length) fail("skill set", `${label} lists skills with no skills/ directory: ${extra.join(", ")}`);
 }
-compareSets("SOURCE.lock", lockSkills);
+// First-party workflows live here and are never replaced during upstream sync.
+const local = (read("LOCAL_SKILLS", "LOCAL_SKILLS") ?? "").trim().split(/\s+/).filter(Boolean);
+for (const name of local) {
+  if (!/^suede-[a-z0-9-]+$/.test(name) || local.indexOf(name) !== local.lastIndexOf(name))
+    fail("LOCAL_SKILLS", "Invalid or duplicate name: " + name);
+  if (lockSkills?.includes(name)) fail("LOCAL_SKILLS", "Also listed in SOURCE.lock: " + name);
+}
+compareSets("SOURCE.lock + LOCAL_SKILLS", lockSkills && [...lockSkills, ...local]);
 compareSets("README table", readmeSkills);
 
 // ---------- hard-coded skill counts in copy ----------
@@ -251,5 +258,5 @@ if (failures.length) {
   process.exit(1);
 }
 console.log(
-  `validate: OK — ${skillDirs.length} skills consistent across skills/, SOURCE.lock and README; manifests at version ${versions.VERSION}; links and branding clean`,
+  `validate: OK — ${skillDirs.length} skills consistent across skills/, SOURCE.lock, LOCAL_SKILLS and README; manifests at version ${versions.VERSION}; links and branding clean`,
 );

@@ -4,6 +4,15 @@ All notable changes to Open GEO are documented in this file. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project uses
 [Semantic Versioning](https://semver.org/).
 
+## 0.2.0 — Unreleased
+
+### Added
+
+- [Suede Revenue Audit](skills/suede-revenue-audit/SKILL.md) brings a local HTML report,
+  optional public HTTPS sampling, search and citation comparisons, and reviewable edits.
+- Open GEO maintains this workflow in [LOCAL_SKILLS](LOCAL_SKILLS). Pack refreshes
+  continue to verify and replace only upstream entries in [SOURCE.lock](SOURCE.lock).
+
 ## 0.1.1 — 2026-11-27
 
 ### Changed
@@ -17,7 +26,7 @@ All notable changes to Open GEO are documented in this file. The format follows
 
 ### Added
 
-- 23 SEO, GEO, AEO and SEO-adjacent agent skills under `skills/`, vendored from
+- 23 original SEO, GEO, AEO and SEO-adjacent agent skills under `skills/`, vendored from
   [JasonColapietro/suede-creator-skills](https://github.com/JasonColapietro/suede-creator-skills)
   and pinned to pack commit `b94c9717` (v0.19.4) in `SOURCE.lock`.
 - Core SEO/GEO skills (7):

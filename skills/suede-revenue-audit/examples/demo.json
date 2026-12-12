@@ -1,0 +1,32 @@
+{
+  "synthetic": true,
+  "origin": "https://harbor.test",
+  "captured": "2026-12-10",
+  "strategic": ["/lessons", "/book"],
+  "pages": [
+    {
+      "url": "/", "status": 200, "template": "home",
+      "html": "<title>Harbor Guitar</title><meta name='description' content='Guitar lessons in Jupiter'><h1>Harbor Guitar</h1>\n<a href='/old'>Lessons</a>\n<a href='/book'>Book a lesson</a>"
+    },
+    {"url": "/old", "status": 301, "location": "/lessons"},
+    {
+      "url": "/lessons", "status": 200, "template": "service",
+      "html": "<title>Harbor Guitar</title>\n<meta name='robots' content='noindex'>\n<h1>Private guitar lessons</h1>\n<a href='/rates'>Check prices</a>"
+    },
+    {"url": "/book", "status": 200, "template": "booking", "html": "<title>Book a lesson</title><h1>Pick a time</h1>"},
+    {"url": "/rates", "status": 404}
+  ],
+  "titles": {"/lessons": "Private guitar lessons in Jupiter | Harbor Guitar"},
+  "search": [
+    {"start":"2026-11-01","end":"2026-11-30","url":"/lessons","query":"private guitar lessons jupiter","clicks":0,"impressions":381}
+  ],
+  "performance": [
+    {"url":"/lessons","device":"Mobile lab","date":"2026-12-10","opportunity":"Resize the 3.2 MB hero image","resource":"/images/guitar.jpg"}
+  ],
+  "competitors": ["https://rival.test"],
+  "answers": [
+    {"date":"2026-12-01","engine":"Demo","locale":"en-US","prompt":"Where can I learn slide guitar in Jupiter?","sources":["https://harbor.test/lessons"]},
+    {"date":"2026-12-10","engine":"Demo","locale":"en-US","prompt":"Where can I learn slide guitar in Jupiter?","sources":["https://rival.test/slide","https://local.test/teachers"]},
+    {"date":"2026-12-10","engine":"Demo","locale":"en-US","prompt":"Who offers evening guitar lessons in Jupiter?","sources":["https://harbor.test/book"]}
+  ]
+}

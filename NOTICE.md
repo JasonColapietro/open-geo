@@ -1,6 +1,6 @@
 # Notice
 
-Open GEO is © 2026 Suede, MIT licensed (see [`LICENSE`](LICENSE)). Skills are vendored from [JasonColapietro/suede-creator-skills](https://github.com/JasonColapietro/suede-creator-skills) at the commit pinned in [`SOURCE.lock`](SOURCE.lock).
+Open GEO is © 2026 Suede, MIT licensed (see [`LICENSE`](LICENSE)). The revenue audit is maintained here. Other skills are vendored from [JasonColapietro/suede-creator-skills](https://github.com/JasonColapietro/suede-creator-skills) at the commit pinned in [`SOURCE.lock`](SOURCE.lock).
 
 ## Credits
 
