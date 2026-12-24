@@ -122,9 +122,10 @@ if (readmeText !== null) {
   const rowsBySkill = new Map();
   readmeText.split(/\r?\n/).forEach((line, i) => {
     if (!line.trimStart().startsWith("|")) return;
-    const m = /`(suede-[a-z0-9-]+)`/.exec(line);
-    if (!m) return;
     const link = /\]\((skills\/[^)/]+)\/SKILL\.md\)/.exec(line);
+    // A row is a skill row when it names a suede- skill or links to any SKILL.md.
+    const m = /`(suede-[a-z0-9-]+)`/.exec(line) ?? (link && /`([a-z0-9][a-z0-9-]*)`/.exec(line));
+    if (!m) return;
     if (!link || link[1] !== `skills/${m[1]}`) fail("README", `line ${i + 1}: ${m[1]} row links to ${link?.[1] ?? "nothing"}`);
     if (!rowsBySkill.has(m[1])) rowsBySkill.set(m[1], []);
     rowsBySkill.get(m[1]).push(i + 1);
@@ -149,7 +150,7 @@ function compareSets(label, list) {
 // First-party workflows live here and are never replaced during upstream sync.
 const local = (read("LOCAL_SKILLS", "LOCAL_SKILLS") ?? "").trim().split(/\s+/).filter(Boolean);
 for (const name of local) {
-  if (!/^suede-[a-z0-9-]+$/.test(name) || local.indexOf(name) !== local.lastIndexOf(name))
+  if (!/^[a-z0-9][a-z0-9-]*$/.test(name) || local.indexOf(name) !== local.lastIndexOf(name))
     fail("LOCAL_SKILLS", "Invalid or duplicate name: " + name);
   if (lockSkills?.includes(name)) fail("LOCAL_SKILLS", "Also listed in SOURCE.lock: " + name);
 }

@@ -1,7 +1,7 @@
 {
   "name": "open-geo",
   "version": "0.2.0",
-  "description": "Open GEO by Suede: 24 open-source agent skills for generative engine optimization (GEO), AI SEO, AEO and technical SEO, for Claude Code, Codex and any agent host.",
+  "description": "Open GEO by Suede: 25 open-source agent skills for generative engine optimization (GEO), AI SEO, AEO and technical SEO, for Claude Code, Codex and any agent host.",
   "license": "MIT",
   "private": true,
   "type": "module",
@@ -15,7 +15,7 @@
   "homepage": "https://github.com/JasonColapietro/open-geo",
   "scripts": {
     "validate": "node scripts/validate.mjs",
-    "test": "node scripts/validate.mjs && node --test skills/suede-seo-audit/scripts/tests/*.test.mjs && python3 -B -m unittest discover -s skills/suede-revenue-audit/tests"
+    "test": "node scripts/validate.mjs && node --test skills/suede-seo-audit/scripts/tests/*.test.mjs skills/open-web-foundations/scripts/tests/*.test.mjs && python3 -B -m unittest discover -s skills/suede-revenue-audit/tests"
   },
   "keywords": [
     "generative-engine-optimization",

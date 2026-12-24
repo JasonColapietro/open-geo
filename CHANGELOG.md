@@ -8,6 +8,9 @@ All notable changes to Open GEO are documented in this file. The format follows
 
 ### Added
 
+- [The Open Web Foundation](skills/open-web-foundations/SKILL.md) scans a live URL, a build folder or a
+  repository across twelve production areas. It ships a zero-dependency scanner, repair recipes for seven
+  stacks, before-and-after comparison and a GitHub Action.
 - [Suede Revenue Audit](skills/suede-revenue-audit/SKILL.md) brings a local HTML report,
   optional public HTTPS sampling, search and citation comparisons, and reviewable edits.
 - Open GEO maintains this workflow in [LOCAL_SKILLS](LOCAL_SKILLS). Pack refreshes
