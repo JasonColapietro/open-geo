@@ -3,7 +3,7 @@ name: open-web-foundations
 description: Audit and repair missing production website foundations in AI-generated or existing web projects. Use when asked to harden a vibe-coded site, improve technical SEO, GEO, accessibility, publishing, performance, security, or release readiness while preserving design and behavior.
 ---
 
-# Open Web Foundations — by Suede
+# The Open Web Foundation by Suede
 
 Turn an existing website into a maintainable, discoverable production website. Work with the existing stack; do not migrate frameworks merely to satisfy a checklist.
 
