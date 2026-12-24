@@ -77,7 +77,7 @@ for n in "${SKILLS[@]}"; do
   fi
 done
 while IFS= read -r n || [ -n "$n" ]; do
-  [[ "$n" =~ ^suede-[a-z0-9-]+$ ]] && [ -f "$REPO/skills/$n/SKILL.md" ] || die "invalid or missing local skill: $n"
+  [[ "$n" =~ ^[a-z0-9][a-z0-9-]*$ ]] && [ -f "$REPO/skills/$n/SKILL.md" ] || die "invalid or missing local skill: $n"
 done < "$LOCAL"
 
 TMP="$(mktemp -d "${TMPDIR:-/tmp}/sync-from-pack.XXXXXX")"

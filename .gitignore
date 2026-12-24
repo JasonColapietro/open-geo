@@ -3,3 +3,5 @@ node_modules/
 .suede-graph-flo-xr/
 reports/
 __pycache__/
+foundation/
+foundation-report/

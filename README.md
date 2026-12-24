@@ -28,6 +28,41 @@ python3 -B skills/suede-revenue-audit/scripts/run.py --site https://example.com/
 
 **Want help with the findings?** [Run client audits in Suede Agent Studio](https://suedeai.app/seo-audit?utm_source=open_geo&utm_medium=github&utm_campaign=revenue_audit&utm_content=studio) or [request a free assessment from Suede Agency](https://suedeai.agency/assessment?utm_source=open_geo&utm_medium=github&utm_campaign=revenue_audit&utm_content=agency) for managed SEO and GEO work. Your audit stays local.
 
+## Vibe code anything. Ship it properly.
+
+**The Open Web Foundation** checks what a generated site usually ships without: indexing, structured data, server-rendered content, real 404s, labels, security headers, migrations, tests and CI. It scores what it can measure and lists what still needs a person.
+
+Run the demo with Node.js 22 or later. It has no dependencies.
+
+```bash
+node skills/open-web-foundations/scripts/foundation.mjs scan --dir skills/open-web-foundations/examples/before --out foundation/before
+node skills/open-web-foundations/scripts/foundation.mjs scan --dir skills/open-web-foundations/examples/after --out foundation/after
+node skills/open-web-foundations/scripts/foundation.mjs compare --before foundation/before/report.json --after foundation/after/report.json
+```
+
+The demo site goes from 28 to 100 on the 15 checks measured in both runs. Scan your own site with `--url https://example.com --repo .`.
+
+**Install the skill, then hand it the repair**
+
+```bash
+npx skills add JasonColapietro/open-geo --skill open-web-foundations
+```
+
+> Use open-web-foundations to audit this entire website. Identify and implement every applicable missing production website foundation. Preserve the existing design and functionality. Fix confirmed issues, run regression tests, verify improvements and report anything unresolved.
+
+**Keep it fixed in CI**
+
+```yaml
+- uses: actions/checkout@v4
+- run: npm ci && npm run build
+- uses: JasonColapietro/open-geo/skills/open-web-foundations@main
+  with:
+    dir: dist
+    fail-on: critical
+```
+
+[See every check](skills/open-web-foundations/references/checks.md) · [CI setup](skills/open-web-foundations/references/ci.md) · [Framework benchmarks](skills/open-web-foundations/references/benchmarks.md)
+
 ## Reproduce a release check
 
 [Original quickstart](https://skills.suedeai.ai/open-geo/#quickstart) · [Suede Skills Directory listing](https://suedeai.directory/plugins/#open-geo) · [Previous release 0.1.1](https://github.com/JasonColapietro/open-geo/releases/tag/v0.1.1)
@@ -77,7 +112,7 @@ claude plugin list
 
 ### Codex
 
-Run this in the project you want to audit. The Skills CLI adds all 24 folders under `.agents/skills/`. Start Codex in that directory and ask `$suede-seo-audit` to review the supplied HTML.
+Run this in the project you want to audit. The Skills CLI adds all 25 folders under `.agents/skills/`. Start Codex in that directory and ask `$suede-seo-audit` to review the supplied HTML.
 
 ```bash
 npx --yes skills@1.9.1 add JasonColapietro/open-geo --agent codex --skill '*' -y
@@ -89,13 +124,14 @@ npx --yes skills@1.9.1 add JasonColapietro/open-geo --agent codex --skill '*' -y
 - **Improve a page around a real query.** Give [`suede-copy`](skills/suede-copy/SKILL.md) the URL, the exact query from a dated search export and the reader’s task. Ask for a revised title, H1 and opening answer, then inspect the changes against the source.
 - **Check visibility in search and AI answers.** Give [`suede-ai-seo`](skills/suede-ai-seo/SKILL.md) a dated prompt panel with the answers and cited URLs. Compare it with search performance for the same page and period. Keep missing observations marked unmeasured.
 
-## The 24 skills
+## The 25 skills
 
-### Core SEO, GEO and AEO skills (8)
+### Core SEO, GEO and AEO skills (9)
 
 | Skill | What it does |
 |---|---|
 | [`suede-revenue-audit`](skills/suede-revenue-audit/SKILL.md) | Ranks sales-page issues, compares cited competitors and produces a printable report and staged edits. |
+| [`open-web-foundations`](skills/open-web-foundations/SKILL.md) | Scans twelve production areas, repairs the gaps with framework recipes and proves the change with a before-and-after score. |
 | [`suede-seo-audit`](skills/suede-seo-audit/SKILL.md) | Scored A-F audit across technical access, metadata, schema, links, E-E-A-T and generative search, with exact fixes. |
 | [`suede-ai-seo`](skills/suede-ai-seo/SKILL.md) | Reviews evidence for AI citations on a fixed prompt panel, including crawler policy, entity consistency, citation-ready pages and prompt-panel measurement. |
 | [`suede-visibility-grader`](skills/suede-visibility-grader/SKILL.md) | Grades one page A-F on findability, clarity, CTA, proof, AI citation readiness and design, with up to five ranked fixes. |
@@ -131,7 +167,7 @@ npx --yes skills@1.9.1 add JasonColapietro/open-geo --agent codex --skill '*' -y
 
 ### What is Open GEO?
 
-Suede maintains 24 skills for technical SEO, answer engine optimization (AEO), generative engine optimization (GEO) and related publishing work. The repository includes the instructions, supporting files and source-review tools under the [MIT license](LICENSE).
+Suede maintains 25 skills for technical SEO, answer engine optimization (AEO), generative engine optimization (GEO) and related publishing work. The repository includes the instructions, supporting files and source-review tools under the [MIT license](LICENSE).
 
 ### What is generative engine optimization (GEO)?
 
@@ -155,7 +191,7 @@ Run `suede-ai-seo` to fix crawler access, align your entity facts, and turn key 
 
 ## Versioning and updates
 
-The revenue audit is maintained in this repository and listed in [LOCAL_SKILLS](LOCAL_SKILLS). Open GEO has its own [version](VERSION) and [release history](CHANGELOG.md). Each remaining skill is pinned to an exact upstream commit in [SOURCE.lock](SOURCE.lock). Refresh the set with `scripts/sync-from-pack.sh <pack-checkout> <ref>`, then run `npm test` with Node 22+ and Python 3.10+ to validate it.
+The revenue audit and The Open Web Foundation are maintained in this repository and listed in [LOCAL_SKILLS](LOCAL_SKILLS). Open GEO has its own [version](VERSION) and [release history](CHANGELOG.md). Each remaining skill is pinned to an exact upstream commit in [SOURCE.lock](SOURCE.lock). Refresh the set with `scripts/sync-from-pack.sh <pack-checkout> <ref>`, then run `npm test` with Node 22+ and Python 3.10+ to validate it.
 
 ## Read the book
 
