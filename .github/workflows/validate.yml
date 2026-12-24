@@ -18,7 +18,7 @@ jobs:
           node-version: 22
       - run: npm test
       - name: Run the foundation action on its demo site
-        uses: ./skills/open-web-foundations
+        uses: ./skills/open-web-foundation
         with:
-          dir: skills/open-web-foundations/examples/after
+          dir: skills/open-web-foundation/examples/after
           fail-on: high

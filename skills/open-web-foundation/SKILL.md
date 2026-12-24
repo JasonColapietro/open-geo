@@ -1,5 +1,5 @@
 ---
-name: open-web-foundations
+name: open-web-foundation
 description: Audit and repair missing production website foundations in AI-generated or existing web projects. Use when asked to harden a vibe-coded site, improve technical SEO, GEO, accessibility, publishing, performance, security, or release readiness while preserving design and behavior.
 ---
 
@@ -93,7 +93,7 @@ Read [the check list](references/checks.md) for every ID, [CI setup](references/
 Every applicable check has evidence or an explicit unknown. Every claimed fix has a diff and a verification result. A passing build alone is not proof of SEO, security, accessibility or production readiness. Never guarantee rankings or claim complete coverage of uninspected routes.
 
 ## Example invocation
-Use open-web-foundations on this repository. Audit all public route templates, repair confirmed missing foundations, preserve the UI and existing behavior, run regression checks, and report unresolved issues. Leave production untouched.
+Use open-web-foundation on this repository. Audit all public route templates, repair confirmed missing foundations, preserve the UI and existing behavior, run regression checks, and report unresolved issues. Leave production untouched.
 
 ## Related resources
 - https://github.com/JasonColapietro/open-geo

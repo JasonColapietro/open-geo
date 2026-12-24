@@ -4,7 +4,7 @@ import { gunzipSync } from "node:zlib";
 import { parseHtml, all, rawText, squash } from "./html.mjs";
 import { parseRobots, isAllowed } from "./robots.mjs";
 
-export const AGENT = "OpenWebFoundations";
+export const AGENT = "OpenWebFoundation";
 const UA = `Mozilla/5.0 (compatible; ${AGENT}/1.0; +https://github.com/JasonColapietro/open-geo)`;
 const MAX_BYTES = 5_000_000;
 const RISKY = /(log-?out|sign-?out|unsubscribe|delete|remove|add-to-cart|\/cdn-cgi\/)/i;
@@ -197,7 +197,7 @@ export async function collect({ url, dir, origin: declared, maxPages, maxLinks =
     seen.set(u, r);
   });
 
-  const probe = await safe(`${origin}/open-web-foundations-missing-page-7f3a`);
+  const probe = await safe(`${origin}/open-web-foundation-missing-page-7f3a`);
   const image = local(home.meta("og:image"), home.base);
   const imageRes = image ? await safe(image) : null;
   let plain = null;

@@ -17,7 +17,7 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - run: npm ci && npm run build
-      - uses: JasonColapietro/open-geo/skills/open-web-foundations@main
+      - uses: JasonColapietro/open-geo/skills/open-web-foundation@main
         with:
           dir: dist
           fail-on: critical

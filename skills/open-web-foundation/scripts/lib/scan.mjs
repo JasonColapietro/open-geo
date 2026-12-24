@@ -9,7 +9,7 @@ export async function scan({ url, dir, repo, origin, maxPages } = {}) {
   if (url && dir) throw new Error("use either a url or a build dir");
   const found = new Map();
   const notes = [];
-  const report = { tool: "open-web-foundations", schema: 1, generatedAt: new Date().toISOString(), target: { url, dir, repo }, framework: null };
+  const report = { tool: "open-web-foundation", schema: 1, generatedAt: new Date().toISOString(), target: { url, dir, repo }, framework: null };
   const merge = (part) => { for (const r of part.results) found.set(r.id, r); notes.push(...part.notes); };
   if (url || dir) {
     const site = await collect({ url, dir, origin, maxPages: maxPages ?? (dir ? 200 : 25) });

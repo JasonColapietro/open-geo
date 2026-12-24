@@ -35,9 +35,9 @@ python3 -B skills/suede-revenue-audit/scripts/run.py --site https://example.com/
 Run the demo with Node.js 22 or later. It has no dependencies.
 
 ```bash
-node skills/open-web-foundations/scripts/foundation.mjs scan --dir skills/open-web-foundations/examples/before --out foundation/before
-node skills/open-web-foundations/scripts/foundation.mjs scan --dir skills/open-web-foundations/examples/after --out foundation/after
-node skills/open-web-foundations/scripts/foundation.mjs compare --before foundation/before/report.json --after foundation/after/report.json
+node skills/open-web-foundation/scripts/foundation.mjs scan --dir skills/open-web-foundation/examples/before --out foundation/before
+node skills/open-web-foundation/scripts/foundation.mjs scan --dir skills/open-web-foundation/examples/after --out foundation/after
+node skills/open-web-foundation/scripts/foundation.mjs compare --before foundation/before/report.json --after foundation/after/report.json
 ```
 
 The demo site goes from 28 to 100 on the 15 checks measured in both runs. Scan your own site with `--url https://example.com --repo .`.
@@ -45,23 +45,23 @@ The demo site goes from 28 to 100 on the 15 checks measured in both runs. Scan y
 **Install the skill, then hand it the repair**
 
 ```bash
-npx skills add JasonColapietro/open-geo --skill open-web-foundations
+npx skills add JasonColapietro/open-geo --skill open-web-foundation
 ```
 
-> Use open-web-foundations to audit this entire website. Identify and implement every applicable missing production website foundation. Preserve the existing design and functionality. Fix confirmed issues, run regression tests, verify improvements and report anything unresolved.
+> Use open-web-foundation to audit this entire website. Identify and implement every applicable missing production website foundation. Preserve the existing design and functionality. Fix confirmed issues, run regression tests, verify improvements and report anything unresolved.
 
 **Keep it fixed in CI**
 
 ```yaml
 - uses: actions/checkout@v4
 - run: npm ci && npm run build
-- uses: JasonColapietro/open-geo/skills/open-web-foundations@main
+- uses: JasonColapietro/open-geo/skills/open-web-foundation@main
   with:
     dir: dist
     fail-on: critical
 ```
 
-[See every check](skills/open-web-foundations/references/checks.md) · [CI setup](skills/open-web-foundations/references/ci.md) · [Framework benchmarks](skills/open-web-foundations/references/benchmarks.md)
+[See every check](skills/open-web-foundation/references/checks.md) · [CI setup](skills/open-web-foundation/references/ci.md) · [Framework benchmarks](skills/open-web-foundation/references/benchmarks.md)
 
 ## Reproduce a release check
 
@@ -131,7 +131,7 @@ npx --yes skills@1.9.1 add JasonColapietro/open-geo --agent codex --skill '*' -y
 | Skill | What it does |
 |---|---|
 | [`suede-revenue-audit`](skills/suede-revenue-audit/SKILL.md) | Ranks sales-page issues, compares cited competitors and produces a printable report and staged edits. |
-| [`open-web-foundations`](skills/open-web-foundations/SKILL.md) | Scans twelve production areas, repairs the gaps with framework recipes and proves the change with a before-and-after score. |
+| [`open-web-foundation`](skills/open-web-foundation/SKILL.md) | Scans twelve production areas, repairs the gaps with framework recipes and proves the change with a before-and-after score. |
 | [`suede-seo-audit`](skills/suede-seo-audit/SKILL.md) | Scored A-F audit across technical access, metadata, schema, links, E-E-A-T and generative search, with exact fixes. |
 | [`suede-ai-seo`](skills/suede-ai-seo/SKILL.md) | Reviews evidence for AI citations on a fixed prompt panel, including crawler policy, entity consistency, citation-ready pages and prompt-panel measurement. |
 | [`suede-visibility-grader`](skills/suede-visibility-grader/SKILL.md) | Grades one page A-F on findability, clarity, CTA, proof, AI citation readiness and design, with up to five ranked fixes. |
