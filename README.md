@@ -30,6 +30,8 @@ python3 -B skills/suede-revenue-audit/scripts/run.py --site https://example.com/
 
 ## Vibe code anything. Ship it properly.
 
+### The most important skill ever made.
+
 **The Open Web Foundation** checks what a generated site usually ships without: indexing, structured data, server-rendered content, real 404s, labels, security headers, migrations, tests and CI. It scores what it can measure and lists what still needs a person.
 
 Run the demo with Node.js 22 or later. It has no dependencies.
