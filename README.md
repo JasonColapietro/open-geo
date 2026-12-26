@@ -114,7 +114,7 @@ claude plugin list
 
 ### Codex
 
-Run this in the project you want to audit. The Skills CLI adds all 25 folders under `.agents/skills/`. Start Codex in that directory and ask `$suede-seo-audit` to review the supplied HTML.
+Run this in the project you want to audit. The Skills CLI adds all 24 folders under `.agents/skills/`. Start Codex in that directory and ask `$suede-seo-audit` to review the supplied HTML.
 
 ```bash
 npx --yes skills@1.9.1 add JasonColapietro/open-geo --agent codex --skill '*' -y
@@ -126,7 +126,7 @@ npx --yes skills@1.9.1 add JasonColapietro/open-geo --agent codex --skill '*' -y
 - **Improve a page around a real query.** Give [`suede-copy`](skills/suede-copy/SKILL.md) the URL, the exact query from a dated search export and the reader’s task. Ask for a revised title, H1 and opening answer, then inspect the changes against the source.
 - **Check visibility in search and AI answers.** Give [`suede-ai-seo`](skills/suede-ai-seo/SKILL.md) a dated prompt panel with the answers and cited URLs. Compare it with search performance for the same page and period. Keep missing observations marked unmeasured.
 
-## The 25 skills
+## The 24 skills
 
 ### Core SEO, GEO and AEO skills (9)
 
@@ -142,7 +142,7 @@ npx --yes skills@1.9.1 add JasonColapietro/open-geo --agent codex --skill '*' -y
 | [`suede-directory-submissions`](skills/suede-directory-submissions/SKILL.md) | Selects and sequences startup, SaaS, AI and MCP directory listings, tracking submissions and verified backlinks. |
 | [`suede-analytics`](skills/suede-analytics/SKILL.md) | Sets up GA4, GTM, key events, consent, UTMs and search and AI channels with readback proof. |
 
-### SEO-adjacent skills (16): competitor pages, copy, PR, social, video, image SEO, ASO and launch
+### SEO-adjacent skills (15): competitor pages, copy, PR, social, video, image SEO and ASO
 
 | Skill | What it does |
 |---|---|
@@ -160,7 +160,6 @@ npx --yes skills@1.9.1 add JasonColapietro/open-geo --agent codex --skill '*' -y
 | [`suede-image`](skills/suede-image/SKILL.md) | Produces Open Graph images, heroes and social graphics with layout, rights, export sizes and image SEO. |
 | [`suede-aso`](skills/suede-aso/SKILL.md) | Optimizes App Store listings: keywords, title, subtitle, description and screenshot fields from real evidence. |
 | [`suede-marketing-loops`](skills/suede-marketing-loops/SKILL.md) | Turns repeatable marketing work, like a weekly ranking watch, into a complete loop spec with state and stop rules. |
-| [`suede-launch-packaging`](skills/suede-launch-packaging/SKILL.md) | Packages software releases: README, release notes, install commands, proof links and clean-install verification. |
 | [`suede-product-marketing`](skills/suede-product-marketing/SKILL.md) | Builds versioned product marketing context: ICP, positioning, objections, customer language, proof and entity facts. |
 
 `NOT FOR` routes that name skills outside this set resolve in the full [Suede creator skills pack](https://github.com/JasonColapietro/suede-creator-skills).
@@ -169,7 +168,7 @@ npx --yes skills@1.9.1 add JasonColapietro/open-geo --agent codex --skill '*' -y
 
 ### What is Open GEO?
 
-Suede maintains 25 skills for technical SEO, answer engine optimization (AEO), generative engine optimization (GEO) and related publishing work. The repository includes the instructions, supporting files and source-review tools under the [MIT license](LICENSE).
+Suede maintains 24 skills for technical SEO, answer engine optimization (AEO), generative engine optimization (GEO) and related publishing work. The repository includes the instructions, supporting files and source-review tools under the [MIT license](LICENSE).
 
 ### What is generative engine optimization (GEO)?
 
