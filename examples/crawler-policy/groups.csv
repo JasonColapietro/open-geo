@@ -1,0 +1,9 @@
+date,token,readable,root_disallowed,named_disallowed,fallback_disallowed,named_not_disallowed,fallback_not_disallowed
+2026-09-20,GPTBot,497,103,81,22,48,346
+2026-09-20,OAI-SearchBot,497,58,34,24,51,388
+2026-09-20,PerplexityBot,497,84,62,22,53,360
+2026-09-20,ClaudeBot,497,106,82,24,42,349
+2026-12-03,GPTBot,497,103,82,21,57,337
+2026-12-03,OAI-SearchBot,497,55,32,23,57,385
+2026-12-03,PerplexityBot,497,81,60,21,58,358
+2026-12-03,ClaudeBot,497,108,85,23,51,338

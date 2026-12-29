@@ -9,7 +9,7 @@ import sys
 AGENTS = ("GPTBot", "OAI-SearchBot")
 
 
-def read_wave(data):
+def read_wave(data, agents=AGENTS):
     """Return every domain, retaining missing observations as None."""
     if data["method_version"] != 2:
         raise ValueError("Expected method version 2")
@@ -21,7 +21,7 @@ def read_wave(data):
         if row["robots_readable"] is False:
             domains[name] = None
             continue
-        pair = tuple(row["policies"][agent]["root_disallowed"] for agent in AGENTS)
+        pair = tuple(row["policies"][agent].get("root_disallowed") for agent in agents)
         if row["robots_readable"] is not True or not all(type(v) is bool for v in pair):
             raise ValueError("Incomplete robots policy")
         domains[name] = pair
