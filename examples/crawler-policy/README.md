@@ -19,3 +19,25 @@ python3 -B -m unittest test_compare
 Compare the [expected results](results.csv) by row. The last four columns count mutually exclusive policies. Add the GPTBot-only and both-disallowed columns to recover the GPTBot total.
 
 Use the readable rows for each date separately. Use the matched rows for changes over time. Both dates had 497 readable files, but only 480 domains were readable on both dates. Within those 480, the number disallowing GPTBot rose from 98 to 102 and the number disallowing OAI-SearchBot fell from 56 to 55. These small differences describe this sample. Unreadable files contribute to neither count.
+
+## Which rules applied to OAI-SearchBot?
+
+A check for the bot's name alone would miss 23 of the 55 root blocks for OAI-SearchBot in the December 3 sample. It would also turn up 57 files that named the bot and left the root unblocked.
+
+| December 3, 2026 · OAI-SearchBot | Root disallowed | Root not disallowed | Total |
+|---|---:|---:|---:|
+| Named group | 32 | 57 | 89 |
+| No named group | 23 | 385 | 408 |
+| All readable files | 55 | 442 | 497 |
+
+The [published parser](https://suedeai.ai/data/ai-crawler-access-index-method-v2.py) merges groups matching the product token. Without a named group it looks for a wildcard group. In the [four-token CSV](groups.csv), `fallback_disallowed` counts wildcard blocks. The `fallback_not_disallowed` column also includes files with no applicable group. An unblocked root tells us nothing about a specific article path, a firewall decision or a publisher's intent.
+
+Run the following from this directory after downloading the two snapshots above.
+
+```sh
+python3 -B groups.py september.json december.json > observed-groups.csv
+diff -u groups.csv observed-groups.csv
+python3 -B -m unittest test_groups
+```
+
+Each date uses its own readable files. Counts across tokens can include the same domain. The domain sample includes infrastructure providers and does not represent news publishers as a group.
