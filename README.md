@@ -94,6 +94,10 @@ bash noindex-demo.sh
 
 [Read the demo script](examples/noindex-demo.sh).
 
+### Compare training and search access
+
+[Reproduce the crawler policy table](examples/crawler-policy/README.md) from two snapshots of the same 1,000 domains. The example separates GPTBot and OAI-SearchBot rules and shows why equal sample sizes can hide a change in which sites were readable.
+
 The audit reads saved HTML. Search Console and a dated sample of engine answers provide the separate evidence you need for indexing, traffic and citation claims. [Inspect the original site change](https://github.com/JasonColapietro/suede-creator-skills/commit/54442bc0dbff0b017bc5c8109c723d0779bb7365).
 
 ## Install in an agent

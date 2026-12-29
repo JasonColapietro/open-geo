@@ -1,0 +1,5 @@
+date,sample,domains,gptbot_only,oai_searchbot_only,both_disallowed,neither_disallowed
+2026-09-20,readable,497,46,1,57,393
+2026-12-03,readable,497,48,0,55,394
+2026-09-20,matched,480,43,1,55,381
+2026-12-03,matched,480,47,0,55,378
